@@ -1,0 +1,16 @@
+{
+	"name": "adfcbresource001",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "ef3704d2-583e-432b-bfd8-804a33e509a3",
+		"tenantId": "f2bf3c79-272d-4024-95bb-f309da4ebfc2"
+	}
+}
